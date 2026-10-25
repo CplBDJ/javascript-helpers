@@ -84,7 +84,7 @@ class HTML {
         let htmlelement = target.match(/HTML/) + target.match(/Element/);
 
         for (let i=0; i<args.length; i++) {
-            if (this.matches(args[1], target, htmlelement)) return true;
+            if (this.matches(args[i], target, htmlelement)) return true;
         };
 
         return false;
