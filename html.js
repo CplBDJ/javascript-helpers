@@ -13,7 +13,7 @@
  * To use the custom element feature, you must first register the custom element. The 
  * custom element must be a subclass of an HTMLElement.
  * Example:
- *     class HTMLInputElementNumeric extends HTMLInputElement { /* Your code here */ }
+ *     class HTMLInputElementNumeric extends HTMLInputElement {  Your code here  }
  *     customElements.define('input-numeric', HTMLInputElementNumeric, { extends: 'input' });
  *     $numericInput = (...args) => $HTML.customElement('input', 'input-numeric', ...args);
  *     var input = $numbericInput(0);
@@ -84,7 +84,7 @@ class HTML {
         let htmlelement = target.match(/HTML/) + target.match(/Element/);
 
         for (let i=0; i<args.length; i++) {
-            if (this.matches(args[0], target, htmlelement)) return true;
+            if (this.matches(args[1], target, htmlelement)) return true;
         };
 
         return false;
