@@ -5,8 +5,8 @@ Small collection of JavaScript files that make programming easier.
 
 | Script | Description |
 | ----------- | ----------- |
-| html.js | Create HTML objects in JavaScript more like in HTML. Allows adding listeners, children and attributes in a function call. |
-| http.js | Simple wrapper around XMLHttpRequest. Only GET and POST methods are implemented. | 
+| [html.js](html.js) | Create HTML objects in JavaScript more like in HTML. Allows adding listeners, children and attributes in a function call. |
+| [http.js](http.js) | Simple wrapper around XMLHttpRequest. Only GET and POST methods are implemented. | 
 
 
 ## html.js
